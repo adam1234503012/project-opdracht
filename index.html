@@ -3,27 +3,104 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Ontdek de wereld van The Maze Runner. Lees over het verhaal en de personages, bekijk de trailers en verken de galerij.">
-  <title>The Maze Runner | Fansite</title>
+  <meta name="description" content="Lees waar The Maze Runner over gaat, leer de hoofdpersonages kennen en bekijk de officiële trailer.">
+  <title>The Maze Runner | Verhaal, trailer en hoofdcast</title>
   <link rel="stylesheet" href="styles.css">
-  <script src="script.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#inhoud">Direct naar de inhoud</a>
   <header class="site-header">
-    <div class="shell header-layout">
-      <a class="brand" href="#start" aria-label="The Maze Runner, start">
-        <span class="maze-mark" aria-hidden="true"></span>
-        <span>MAZE RUNNER</span>
-      </a>
-      <nav class="site-nav" aria-label="Hoofdnavigatie">
-        <a href="#film">De film</a>
-        <a href="#trailers">Trailers</a>
+    <div class="container header-content">
+      <a class="brand" href="#start">The Maze Runner</a>
+      <nav aria-label="Hoofdnavigatie">
+        <a href="#verhaal">Het verhaal</a>
+        <a href="#trailer">Trailer</a>
         <a href="#galerij">Galerij</a>
-        <a href="#faq">FAQ</a>
+        <a href="#hoofdcast">Hoofdcast</a>
       </nav>
-      <a class="header-contact" href="#contact">Stel een vraag</a>
     </div>
   </header>
 
-  
+  <main class="container" id="start">
+    <header class="intro">
+      <p class="label">De film uit 2014</p>
+      <h1>The Maze <span>Runner</span></h1>
+      <p class="intro-text">Thomas wordt wakker op een plek die hij niet kent. Achter de hoge muren wacht een doolhof dat steeds verandert.</p>
+    </header>
+
+    <section class="film-info" id="verhaal" aria-labelledby="verhaal-titel">
+      <div class="film-story">
+        <h2 id="verhaal-titel">Het verhaal</h2>
+        <p>Thomas komt zonder herinneringen terecht in de Glade, een open plek omringd door hoge muren. De jongeren die er wonen hebben hun eigen regels en taken. Een kleine groep, de Runners, verkent overdag het doolhof en probeert de routes in kaart te brengen.</p>
+        <p>Iedere avond sluiten de poorten. Wie in het doolhof achterblijft, loopt gevaar door de Grievers, wezens die tussen de muren rondzwerven. Thomas wil begrijpen waarom ze zijn opgesloten. Wanneer Teresa aankomt, begint de groep te twijfelen of de regels die hen veilig hielden nog genoeg zijn.</p>
+      </div>
+      <dl class="film-facts" aria-label="Filmgegevens">
+        <div><dt>Regie</dt><dd>Wes Ball</dd></div>
+        <div><dt>Speelduur</dt><dd>1 uur en 53 minuten</dd></div>
+        <div><dt>Genre</dt><dd>Sciencefiction, avontuur en actie</dd></div>
+        <div><dt>Gebaseerd op</dt><dd>De roman van James Dashner</dd></div>
+      </dl>
+    </section>
+
+    <div class="media-grid">
+      <section id="trailer" aria-labelledby="trailer-titel">
+        <h2 id="trailer-titel">Filmtrailer</h2>
+        <a class="trailer-link" href="https://www.youtube.com/watch?v=64-iSYVmMVY">
+          <span class="play-icon" aria-hidden="true"></span>
+          <span>Bekijk de officiële trailer op YouTube</span>
+        </a>
+      </section>
+
+      <section id="galerij" aria-labelledby="galerij-titel">
+        <h2 id="galerij-titel">Galerij</h2>
+        <figure>
+          <img src="assets/doolhof.jpg" alt="Een smalle doorgang tussen hoge muren begroeid met klimop" width="1536" height="1024">
+          <figcaption>Conceptbeeld van een doorgang in het doolhof. De hoge muren maken het lastig om te zien wat er achter de volgende bocht ligt.</figcaption>
+        </figure>
+      </section>
+    </div>
+
+    <section class="cast" id="hoofdcast" aria-labelledby="cast-titel">
+      <h2 id="cast-titel">Hoofdcast</h2>
+      <dl class="cast-grid">
+        <div>
+          <dt>Thomas</dt>
+          <dd class="actor">Dylan O’Brien</dd>
+          <dd>Thomas is nieuw in de Glade. Hij wil weten wie de groep heeft opgesloten en zoekt een weg door het doolhof.</dd>
+        </div>
+        <div>
+          <dt>Teresa</dt>
+          <dd class="actor">Kaya Scodelario</dd>
+          <dd>Teresa komt kort na Thomas aan. Haar komst roept nieuwe vragen op over wie er achter het doolhof zit.</dd>
+        </div>
+        <div>
+          <dt>Newt</dt>
+          <dd class="actor">Thomas Brodie-Sangster</dd>
+          <dd>Newt legt Thomas uit hoe de groep in de Glade samenleeft en waarom de regels er zijn.</dd>
+        </div>
+        <div>
+          <dt>Minho</dt>
+          <dd class="actor">Ki Hong Lee</dd>
+          <dd>Minho leidt de Runners. Hij verkent het doolhof en kent de gangen beter dan de meeste bewoners.</dd>
+        </div>
+        <div>
+          <dt>Gally</dt>
+          <dd class="actor">Will Poulter</dd>
+          <dd>Gally houdt vast aan de regels die de groep beschermen. Hij vindt dat Thomas te veel risico neemt.</dd>
+        </div>
+        <div>
+          <dt>Alby</dt>
+          <dd class="actor">Aml Ameen</dd>
+          <dd>Alby leidt de groep in de Glade en zorgt ervoor dat iedereen een taak heeft.</dd>
+        </div>
+      </dl>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <span>The Maze Runner · Schoolproject</span>
+      <a href="https://www.20thcenturystudios.com/movies/the-maze-runner">Officiële filmpagina</a>
+    </div>
+  </footer>
+</body>
+</html>
