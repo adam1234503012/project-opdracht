@@ -11,8 +11,6 @@ Maak in Miro één kaart per user story. Zet de activiteiten bovenaan en de spri
 | Sprint 1 · Basiswebsite | US01 Navigeren op de website | US02 Verhaal en hoofdcast bekijken | |
 | Sprint 2 · Media | | | US04 Filmtrailer bekijken · US05 Galerijfoto bekijken |
 
-De FAQ (US03) en het vraagformulier (US06) staan hieronder als mogelijke uitbreidingen voor een latere sprint.
-
 ## Stories en subtaken in Azure Boards
 
 Gebruik het epic **Maze Runner-website**. Plaats US01 onder **Homepage en navigatie**, US02 onder **Filminformatie** en US04 en US05 onder **Media**. Hergebruik de bestaande stories voor filminformatie, trailers en galerij. Koppel **Menu maken** aan US01.
@@ -32,11 +30,6 @@ Gebruik het epic **Maze Runner-website**. Plaats US01 onder **Homepage en naviga
 - **US05** · Als bezoeker wil ik een beeld van het doolhof kunnen bekijken, zodat ik een indruk krijg van de locatie. De galerij toont één beeld met een bijschrift en alt-tekst.
 
 Voeg het PNG-bestand uit de tabel toe als bijlage bij de HTML-taak. Laat bij de review een teamlid de acceptatiecriteria controleren op mobiel en desktop en de bevindingen in de pull request vastleggen. Voeg de pull request na goedkeuring samen in de mergetaak.
-
-### Latere uitbreidingen
-
-- **US03 · Veelgestelde vragen bekijken** · Als bezoeker wil ik antwoorden kunnen openen, zodat ik snel meer over de film te weten kom. [Wireframe](wireframes/03-faq.png)
-- **US06 · Een vraag stellen** · Als bezoeker wil ik een vraag kunnen invoeren, zodat ik die kan bewaren binnen dit schoolproject. [Wireframe](wireframes/06-vraag.png)
 
 ## Checklist voor de 15 beoordelingspunten
 

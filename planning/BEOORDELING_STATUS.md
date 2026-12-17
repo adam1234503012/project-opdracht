@@ -18,7 +18,7 @@ Deze controle is gebaseerd op de drie beoordelingsscreenshots en de huidige proj
 
 | Onderdeel | Status | Bewijs of open actie |
 |---|---|---|
-| Alle code gecommit | Gereed | Commit `491cd94` bevat de website, planning, wireframes, checklist en het Word-verslag. |
+| Alle code gecommit | Gereed | Commit `8de4389` bevat de website, planning, wireframes, checklist en het Word-verslag. |
 | Verschillende branches | Gereed | GitHub bevat bestaande featurebranches en de nieuwe branches `dev` en `feature/sprint02-complete`. |
 | Werk volgens planning | Gereed in de repository | Website en planning noemen dezelfde onderdelen. Controleer Azure Boards tegen de planning. |
 | Featurebranches gemerged | Openstaand | Maak een pull request naar `main` en merge die vóór de sprintreview. |
